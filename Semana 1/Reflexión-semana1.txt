@@ -1,0 +1,11 @@
+Reflexión de la semana
+
+¿Qué relación encuentras entre el uso responsable de la información en internet, la participación ciudadana y la organización del trabajo técnico con herramientas como Git?
+
+Hay una relación común entre estos tres temas: todos dependen de cómo las personas colaboran, comparten información y asumen responsabilidad en entornos digitales.
+
+El uso responsable de la información en internet implica verificar fuentes, respetar derechos y comunicar con ética. Esto es clave para una participación ciudadana informada, donde las personas toman decisiones, opinan y actúan basándose en información confiable, lo que fortalece la democracia.
+
+Por otro lado, herramientas como Git en el trabajo técnico también se basan en principios similares: colaboración, transparencia y responsabilidad. Cada cambio queda registrado, se pueden revisar aportes y se trabaja en conjunto de forma organizada.
+
+En resumen, tanto en la ciudadanía digital como en el desarrollo técnico, el manejo responsable de la información y la colaboración estructurada permiten construir confianza, tomar mejores decisiones y lograr objetivos colectivos de manera eficiente.
