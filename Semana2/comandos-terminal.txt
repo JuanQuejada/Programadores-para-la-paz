@@ -1,0 +1,9 @@
+Comandos Utilizados:
+
+mkdir
+in 
+Comandos
+git add .
+git status
+git commit -m
+git push -u

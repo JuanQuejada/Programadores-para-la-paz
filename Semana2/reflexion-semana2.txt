@@ -1,0 +1,12 @@
+¿Por qué es importante para un desarrollador saber usar la terminal para navegar y organizar archivos dentro de un proyecto?
+
+Para un desarrollador, la terminal no es solo una alternativa visual; es el centro de control de su entorno de trabajo. 
+Dominarla marca la diferencia entre ser un usuario y ser un administrador de sistemas. Aquí detallo algunas de las razones:
+1. Velocidad y Eficiencia: Moverse entre carpetas, crear 10 archivos de golpe o buscar una palabra específica dentro de 100
+documentos es mucho más rápido escribiendo una línea de comando que haciendo clic derecho y navegando por menús visuales.
+2. Consistencia entre Sistemas: Los comandos básicos (ls, cd, pwd, mkdir) son prácticamente universales o tienen equivalentes muy similares.
+Esto te permite saltar de una Mac a una computadora con Linux o a una terminal de Windows y ser productivo de inmediato.
+3.Mejor comprensión del sistema: Usar la terminal te ayuda a entender cómo funciona tu sistema operativo: Estructura de archivos, Permisos, Procesos
+Esto nos ayuda a convertirnos en un desarrollador más sólido, no solo alguien que “usa herramientas”.
+
+Un desarrollador que domina la terminal no solo trabaja más rápido, sino que puede resolver problemas que otros ni siquiera saben abordar.
