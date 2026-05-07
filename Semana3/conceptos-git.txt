@@ -1,0 +1,11 @@
+Repositorio: un repositorio es un tipo de carpeta inteligente donde se guardan los cambios, archivos y carpetas de un proyecto.
+             A diferencia de una carpeta normal, como las que podemos encontrar y crear en el explorador de archivos, el repositorio
+             guarda no solo los archivos actuales sino que tambien guarda todo el historial de cambios que han ocurrido desde que se 
+             crea el repositorio. Este repositorio puede ser local o remoto (esta en la nube, ejemplo: GitHub)
+
+Commit: Un commit es una captura del estado actual de los archivos con los que se está trabajando en el proyecto en un momento en especifico.
+        No es como un simple guardar como el que encontramos en los programas de office, mas bien es como crear puntos de restauración desde 
+        donde se puede reiniciar el proyecto en caso de que se presente un error o falla en el proyecto, para dar un ejemplo.
+
+Push:   El push es un comando de instruccion que le damos a herramientas como git que al utilizarlo, nos permite subir los cambios a la nube
+        desde el repositorio local despues de haber ejecutado el comando commit.

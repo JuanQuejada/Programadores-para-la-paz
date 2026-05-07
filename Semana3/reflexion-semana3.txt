@@ -1,0 +1,21 @@
+¿Por qué es importante que los proyectos de software mantengan un registro de cambios usando herramientas como Git?
+
+Mantener un registro de cambios o un "historial" no es solo una buena practica en la programacion, sino que es el
+salvavidas que tienen los desarrolladores y quienes aspiramos a serlo. Sin herramientas como Git, que nos permiten
+tener estos puntos de restauracion la programación sería un trabajo interminable y muy desgastante.
+
+Hay algunas razones fundamentales que es importante resaltar de tener este tipo de puntos de recuperación o historiales:
+
+1.  Deshacer errores: Si al escribir un codigo, se comete un error y el sistema no corre, se puede regresar hasta el punto
+    donde todo iba bien y era funcional en cuestion de segundos.
+
+2.  Expeimentacion segura: al crear ramas en git, se le permite al desarrollador probar ideas o conceptos nuevos para el 
+    proyecto, si funcionan se quedan, si no funcionan simplemente se puede borrar la rama y es como si nada hubiera pasado.
+
+3.  Trabajo colaborativo: al igual que otras herramientas en la nube, los desarrolladores de software pueden trabajar de 
+    manera articulada e individual desde su comodidad y al final fusionar los cambios o desarrollos creados y la herramienta
+    nos al finalizar nos muestra si hay conflictos entre los comandos fusionados.
+
+4.  Documentacion del progreso: el comando commit nos sirve como un diario, en el que se guardan las actuaciones que se realizan
+    sobre el proyecto. Nos ayuda a entender la evolucion de la logica del proyecto que se esta creando y facilita la creacion de 
+    nuevas versiones mejoradas.
