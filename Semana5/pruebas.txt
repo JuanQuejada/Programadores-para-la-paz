@@ -1,0 +1,11 @@
+Al abrir la ruta "http://localhost:3000 en el navegador,
+el navegador me muestra una pestaña con el siguiente mensaje:
+El Servidor está activo
+
+Al abrir la ruta "http://localhost:3000/saludo en el navegador,
+el navegador me muestra el siguiente mensaje:
+Hola Comunidad, es un placer saludorlos
+
+Al abrir la ruta "http://localhost:3000/mensaje/Juan en el navegador,
+el navegador me muestra el siguiente mensaje:
+Hola Juan

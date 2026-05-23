@@ -1,0 +1,12 @@
+La ruta actualmente:
+
+recibe información
+procesa el mensaje
+devuelve confirmación
+
+En una app comunitaria serviria para:
+
+reportes ciudadanos
+incidencias vecinales
+solicitudes comunitarias
+comunicación entre vecinos y administradores
