@@ -1,0 +1,18 @@
+Las APIs no se deben considerar solo como herramientas para la interacción efectiva con las comunidades,
+los APIs deben verse más como catalizadores de transparencia y colaboración. Estos permiten organizar
+información clara, para permitir que los miembros de las comunidades dejen de ser receptores pasivos de 
+información y se conviertan en parte activa de una red de seguridad y bienestar compartido.
+
+Las APIs permiten que la información fluya desde diversas fuentes, como sensores, ciudadanos, instituciones,
+etc., hacia plataformas centrales que se encargan de procesar y distribuir estos contenidos.
+
+Un caso de éxito que podemos mencionar es el de Waze, que a traves de su programa de datos intercambia 
+información con instituciones de gobiernos locales y ciudadanos mediante APIs, para realizar procesos de
+notificación sobre cierres de calles, construcciones, actividades que reducen el trafico, entre otras;
+en contraste los demás usuarios de la aplicacion reciben alertas tempranas y en tiempo real sobre los reportes
+realizados por otros conductores y las propias entidades de gobierno.
+
+El uso de APIs es tan importante ya que permite, por ejemplo crear alertas clasificandolas por prioridad,
+además, se permite definir areas geograficas precisas para que solo los afectados reciban notificaciones 
+y la caracteristica mas importante podriamos decir que es la capacidad que permiten las APIs de enviar 
+alertas multicanal, ejemplo radio, television, telefonos moviles, señales de transito, entre otros.
