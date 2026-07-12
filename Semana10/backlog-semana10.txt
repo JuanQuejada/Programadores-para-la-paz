@@ -1,0 +1,16 @@
+Historias de usuario priorizadas
+
+1. Como ciudadano quiero registrar una incidencia con ubicación, descripción
+y evidencia fotográfica para reportar un problema que afecte a mi comunidad.
+
+2. Como coordinador de la veeduría quiero recibir una notificación cuando se
+registre un nuevo reporte para revisarlo y asignarle seguimiento oportunamente.
+
+3. Como miembro del equipo de veeduría quiero consultar y filtrar los reportes
+por estado, fecha o ubicación para hacer seguimiento a los casos.
+
+4. Como ciudadano quiero consultar el estado de mi reporte para conocer si está
+en revisión, en proceso o resuelto.
+
+5. Como administrador quiero generar un resumen de los reportes registrados para
+identificar tendencias y apoyar la toma de decisiones de la comunidad.

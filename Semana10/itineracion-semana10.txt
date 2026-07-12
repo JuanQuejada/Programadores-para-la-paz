@@ -1,0 +1,23 @@
+Priorización del backlog y definición de terminado
+
+1. ¿Qué 2 tareas del backlog harías primero?
+
+Tarea 1: Implementar el registro de incidencias por parte del ciudadano.
+
+Tarea 2: Implementar la notificación al coordinador cuando se registre una nueva incidencia.
+
+2. ¿Por qué son las más importantes?
+
+Estas tareas son las más importantes porque representan el flujo principal de la solución.
+Sin la posibilidad de registrar una incidencia, no existe información para gestionar. Además,
+la notificación al coordinador permite que los reportes sean atendidos rápidamente, iniciando
+el proceso de seguimiento y resolución.
+
+3. Definición simple de "Terminado"
+
+Una tarea se considera terminada cuando cumple con los siguientes criterios:
+
+- La funcionalidad implementada funciona correctamente según los requisitos.
+- Fue probada y no presenta errores críticos.
+- El código fue registrado en Git con un commit descriptivo.
+- La funcionalidad está disponible para ser revisada por el equipo o el cliente.
