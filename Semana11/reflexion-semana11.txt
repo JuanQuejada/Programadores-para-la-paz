@@ -1,0 +1,16 @@
+Una plataforma tecnológica que busca promover la participación ciudadana necesita una base de datos, un sistema de autenticación de usuarios y mecanismos
+de protección de la información, porque sin esos elementos sería muy difícil ofrecer una experiencia segura y organizada. La base de datos es la que permite
+guardar toda la información importante, como las causas publicadas, los apoyos recibidos y los datos de los usuarios. Gracias a ella, la información no se 
+pierde cada vez que alguien cierra la aplicación y siempre está disponible cuando se necesita.
+
+Por otro lado, la autenticación de usuarios es clave para saber quién está usando la plataforma. Al iniciar sesión con una cuenta, cada persona puede 
+participar de forma responsable, crear causas, apoyar iniciativas y tener un historial de sus actividades. Además, ayuda a evitar que cualquiera haga 
+publicaciones falsas o que una misma persona manipule el sistema creando apoyos de manera ilimitada.
+
+La protección de la información también juega un papel muy importante. En una plataforma de este tipo se manejan datos personales, como nombres, correos
+electrónicos y otra información que los usuarios comparten al registrarse. Si esos datos no estuvieran protegidos, podrían ser vistos o utilizados por 
+personas sin autorización, lo que pondría en riesgo la privacidad y la confianza de la comunidad.
+
+En pocas palabras, estos tres elementos trabajan juntos para que la plataforma funcione de manera confiable. La base de datos organiza la información, la
+autenticación verifica la identidad de los usuarios y la protección de los datos mantiene segura la información personal. Así, las personas pueden participar
+con tranquilidad, sabiendo que sus datos están protegidos y que la plataforma es un espacio serio, seguro y pensado para beneficiar a toda la comunidad.

@@ -1,0 +1,19 @@
+La interfaz de la plataforma sería sencilla, moderna y fácil de usar para que cualquier persona pueda participar sin complicarse. 
+Al entrar, lo primero que aparecería sería una lista con todas las causas disponibles, mostradas en tarjetas con un título llamativo,
+una breve descripción y la fecha de publicación. Así, los usuarios podrían recorrer las diferentes iniciativas y decidir cuáles les 
+interesan más.
+
+En la parte superior habría un botón de "Crear causa" que abriría un formulario. Este formulario tendría campos básicos como el título
+de la causa, una descripción donde se explique el problema o la propuesta, una categoría y un botón para publicar. La idea es que crear
+una nueva causa sea un proceso rápido y que no tome más de un par de minutos.
+
+Cada tarjeta de una causa tendría un botón grande y visible de "Apoyar". Al hacer clic, el apoyo se registraría automáticamente y el 
+usuario recibiría una pequeña confirmación para saber que su participación fue exitosa. De esta forma, apoyar una iniciativa sería algo 
+tan simple como presionar un botón.
+
+Junto al botón también aparecería un contador de apoyos, actualizado en tiempo real, para que todos puedan ver cuántas personas ya respaldan 
+esa causa. Esto ayuda a identificar cuáles iniciativas están generando más interés dentro de la comunidad y motiva a más personas a sumarse.
+
+En general, el diseño tendría colores agradables, botones claros e íconos fáciles de entender, pensando en que cualquier usuario, incluso si
+no tiene mucha experiencia con aplicaciones, pueda navegar sin perderse. El objetivo es que la experiencia sea rápida, intuitiva y que anime
+a la comunidad a participar activamente en las causas que le importan.

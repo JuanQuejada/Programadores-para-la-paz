@@ -1,0 +1,31 @@
+Modelo básico de datos para una plataforma comunitaria
+
+Entidad: Evento
+
+Campos principales:
+
+id
+nombre
+descripcion
+lugar
+fecha
+organizador
+
+Propósito:
+Almacenar la información de los eventos comunitarios que
+se publican en la plataforma para que los vecinos puedan 
+conocerlos y participar.
+
+Entidad: Inscripción
+
+Campos principales:
+
+id
+evento_id
+participante
+fecha_inscripcion
+estado
+
+Propósito:
+Registrar las personas que se inscriben a cada evento, permitiendo 
+llevar un control de la participación y la asistencia.
