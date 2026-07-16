@@ -1,0 +1,21 @@
+El modelo está compuesto por dos entidades principales: Noticia y Comentario.
+
+1. Entidad: Noticia
+Almacena las publicaciones, avisos o artículos de interés general para la comunidad.
+
+
+id --- Identificador único de la noticia.
+titulo --- El encabezado o título principal de la publicación.
+contenido --- El texto detallado del aviso, artículo o evento.
+autor --- Persona, grupo o comité responsable de la publicación.
+fecha_publicacion --- Fecha en la que se difunde la noticia a la comunidad.
+
+2. Entidad: Comentario
+Registra las opiniones o respuestas que los vecinos aportan sobre una noticia específica.
+
+
+id --- Identificador único del comentario.
+noticia_id --- Clave foránea que referencia a la Noticia comentada.
+autor --- Nombre del vecino o miembro de la comunidad.
+texto --- El mensaje, opinión o consulta escrita.
+fecha --- Fecha y hora exacta en la que se registró el comentario.

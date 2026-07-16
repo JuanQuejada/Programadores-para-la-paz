@@ -1,0 +1,6 @@
+Evento: Cambio de estado de una tarea a "Urgente".
+
+Mensaje: Una tarea fue marcada como urgente. Ingresa a la plataforma para revisarla y tomar acción.
+
+Información que no debe enviarse: Nombres de clientes, documentos de identidad, correos electrónicos, 
+archivos adjuntos, contraseñas o cualquier dato personal o confidencial.

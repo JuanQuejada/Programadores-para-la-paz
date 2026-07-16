@@ -1,0 +1,5 @@
+1. El ciudadano ingresa a la plataforma "Petición en 3 Clics" y selecciona la opción para crear una nueva petición.
+2. Completa un formulario breve con la descripción de su necesidad o solicitud y confirma su interés.
+3. La petición queda almacenada en la base de datos y se notifica a otros usuarios sobre la nueva causa.
+4. Otros ciudadanos pueden apoyar la petición haciendo clic en un botón de apoyo, sumando sus votos o firmas.
+5. El sistema recopila los apoyos y, si alcanza un umbral definido, genera automáticamente un informe o documento oficial que puede ser enviado a las autoridades o instituciones correspondientes.
